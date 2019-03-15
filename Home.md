@@ -35,3 +35,7 @@ In general, we need a concept to describe
   * this can be either shell-wise (edge/vertex neighbours of cells) or
   * by specifying halos (only for regular grids, can be asymmetric)
 
+## Idea
+
+* inflated grid is an unstructured grid of a regular grid
+
