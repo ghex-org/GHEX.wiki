@@ -30,6 +30,7 @@
 
 * Buffer space computed and allocated in "setup phase" (requires compile time knowledge of fields to be communicated)
 * Buffer space computed and allocated in actual exchange (performance?)
+* Buffer space computed the first time the data is collected (similar to std::vector, but this would be hard on GPUs) and then reused in the subsequent calls (and eventually adapted is more is needed)
 * Should phases like packing, unpacking, send, recv etc be exposed publicly?
 
 
